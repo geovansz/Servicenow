@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>user_ibge</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>hKX3hMRJYqIBrhHFrg6kORorhKohGTsesUtHpkkE5F8=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_1138375_integr_0.user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>user</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-14 13:03:36</sys_created_on>
+        <sys_id>3c94e97683633210085bf0b6feaad3af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1138375_integr_0.user</sys_name>
+        <sys_package display_value="Integraçao IBGE" source="x_1138375_integr_0">2894e97683633210085bf0b6feaad35c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Integraçao IBGE">2894e97683633210085bf0b6feaad35c</sys_scope>
+        <sys_update_name>sys_user_role_3c94e97683633210085bf0b6feaad3af</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-14 13:03:36</sys_updated_on>
+    </sys_user_role>
+</record_update>
